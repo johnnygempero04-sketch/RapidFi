@@ -1,0 +1,20 @@
+{
+ "product": "jktech-gb31",
+ "channel": "gb31",
+ "generated": 1796979087,
+ "min_supported": "1.3.29",
+ "revoked_versions": [],
+ "latest": {
+  "version": "1.3.30-gb31",
+  "changelog_en": "JKTECH .31 1.3.30-gb31: Backup / Update page + online update.",
+  "changelog_tl": "JKTECH .31 1.3.30-gb31: Backup / Update page at online update.",
+  "x86_64": {
+   "url": "RapidFi-update-1.3.30-gb31-x86_64.rfu",
+   "size": 2153781,
+   "b2": "b9414fd170d552e4f27d72479d8ac8cf435af730d6dd37df41a2387433340fa6",
+   "sha256": "9384e7eb0cdd61cf6eb7bf782f6e1092bd29a13506eb83966b7f01d23955fb9e",
+   "min_from": "1.3.29",
+   "restart": "manager"
+  }
+ }
+}
