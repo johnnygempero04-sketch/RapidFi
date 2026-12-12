@@ -1,0 +1,28 @@
+{
+ "product": "rapidfi",
+ "channel": "stable",
+ "generated": 1797045865,
+ "min_supported": "1.4.1-opi-isp",
+ "revoked_versions": [],
+ "latest": {
+  "version": "1.4.3",
+  "changelog_en": "Full-system update: makes this unit identical to the current RapidFi system (manager, PisoWiFi, themes). PPPoE and PisoWiFi users stay connected and keep their time.",
+  "changelog_tl": "Buong-sistemang update: gagawing kapareho ng kasalukuyang RapidFi system (manager, PisoWiFi, themes). Hindi madidiskonekta ang PPPoE at PisoWiFi users at hindi mababawasan ang oras nila.",
+  "arm": {
+   "url": "RapidFi-update-1.4.3-arm.rfu",
+   "size": 8014341,
+   "b2": "c231c4e5bd2a14482af9b4c703ca08e74e54a726f67675d9a959ff8b75e659d3",
+   "sha256": "62e76256cca3c080703340c0f06e6ba65f615ac21d2aa9d99f25ef7668552837",
+   "min_from": "1.4.1-opi-isp",
+   "restart": "manager+pisowifi"
+  },
+  "x86_64": {
+   "url": "RapidFi-update-1.4.3-x86_64.rfu",
+   "size": 8216329,
+   "b2": "37874b1ec71b3d107d0ba5b018743747ee53acdf7e137c78a4c17e3c8a4e72c7",
+   "sha256": "9d88f87e42ead7d6d90ed33ea8b0eac6e2a11116abf7db2c0c00dd015a53729a",
+   "min_from": "1.4.1-opi-isp",
+   "restart": "manager+pisowifi"
+  }
+ }
+}
