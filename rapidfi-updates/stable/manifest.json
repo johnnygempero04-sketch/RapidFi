@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797158128,
+ "generated": 1797178446,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.4-opi-isp",
-  "changelog_en": "RapidFi 1.4.4: device license (RFM-) with 11-day trial, License tab (Activate / Deactivate / Transfer + sub-vendo list), online Sub Vendo codes (RFS-), expired-license screen on login and portal. The .31 line gets activation only (no trial, never locks). PPPoE and PisoWiFi users stay connected and keep their time.",
-  "changelog_tl": "RapidFi 1.4.4: device license (RFM-) na may 11-araw na trial, bagong License tab (Activate / Deactivate / Transfer + listahan ng sub-vendo), online Sub Vendo codes (RFS-), at Expired license screen sa login at portal. Sa .31: activation lang (walang trial, hindi nala-lock). Walang PPPoE o PisoWiFi user na mapuputol at buo ang oras nila.",
+  "version": "1.4.5-opi-isp",
+  "changelog_en": "RapidFi 1.4.5: modals scroll on phones; Hotspot port + VLAN picker with preview/apply/rollback; NoDogSplash fixes; per-account map for PPPoE; remote access agent.",
+  "changelog_tl": "RapidFi 1.4.5: naii-scroll na ang mahahabang modal sa phone; Hotspot port + VLAN picker na may preview/apply/rollback; ayos ang NoDogSplash; map ng bawat PPPoE account; remote access agent.",
   "arm": {
-   "url": "RapidFi-update-1.4.4-opi-isp-arm.rfu",
-   "size": 8060128,
-   "b2": "3861022681fce38949b8a1abe29c226806ece3fe929aa44c542a383adc9dd344",
-   "sha256": "8889da8a852e652fb31a23e0ddab601342d9ec19326629eabf85dade35af35b7",
+   "url": "RapidFi-update-1.4.5-opi-isp-arm.rfu",
+   "size": 8165391,
+   "b2": "d60814b8e126c9b06c1c1dddeedada098269e45a819befdb1bc2f5795d3b9300",
+   "sha256": "f2d61843fb8f34e654d451eb439d8636bead8804eb981a1fb4dd02f98de56c1a",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.4.4-opi-isp-x86_64.rfu",
-   "size": 8263700,
-   "b2": "9d3a5bbb3a2e82d87a1863fd80f3bed247acda083657fad353d1addd7f70cae6",
-   "sha256": "78be01a91c4e1020917fdb123424e9171285f213f9bf72aa8e6848938abd62f8",
+   "url": "RapidFi-update-1.4.5-opi-isp-x86_64.rfu",
+   "size": 8372104,
+   "b2": "fed10c4ea7f967401f352ba366c22b40a62918455520a8886c8e837984a30ac9",
+   "sha256": "cb64f343ea2cd1eb9d5d13a81eea918158145b57108263223acd06337fba0024",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }

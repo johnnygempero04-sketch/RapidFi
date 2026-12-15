@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797158128,
+ "generated": 1797178446,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.4-opi-isp",
-  "changelog_en": "RapidFi 1.4.4: device license (RFM-) with 11-day trial, License tab (Activate / Deactivate / Transfer + sub-vendo list), online Sub Vendo codes (RFS-), expired-license screen on login and portal. The .31 line gets activation only (no trial, never locks). PPPoE and PisoWiFi users stay connected and keep their time.",
-  "changelog_tl": "RapidFi 1.4.4: device license (RFM-) na may 11-araw na trial, bagong License tab (Activate / Deactivate / Transfer + listahan ng sub-vendo), online Sub Vendo codes (RFS-), at Expired license screen sa login at portal. Sa .31: activation lang (walang trial, hindi nala-lock). Walang PPPoE o PisoWiFi user na mapuputol at buo ang oras nila.",
+  "version": "1.4.5-opi-isp",
+  "changelog_en": "RapidFi 1.4.5: modals scroll on phones; Hotspot port + VLAN picker with preview/apply/rollback; NoDogSplash fixes; per-account map for PPPoE; remote access agent.",
+  "changelog_tl": "RapidFi 1.4.5: naii-scroll na ang mahahabang modal sa phone; Hotspot port + VLAN picker na may preview/apply/rollback; ayos ang NoDogSplash; map ng bawat PPPoE account; remote access agent.",
   "x86_64": {
-   "url": "RapidFi-update-1.4.4-opi-isp-gb31-x86_64.rfu",
-   "size": 16041078,
-   "b2": "ccc27037e2c1206ddd015717e82aebe08fe63d7443d4dbdaa8c0b2ca26030753",
-   "sha256": "4be3489e6e760faef2b259bc72a58aae6122dead01cc5c46f9b9fb13e795a25b",
+   "url": "RapidFi-update-1.4.5-opi-isp-gb31-x86_64.rfu",
+   "size": 16148614,
+   "b2": "ce62c447db4f975587ddb4a03960c37cf9b8bc27cba065ec6161c80b6227d228",
+   "sha256": "f3e3eaeb79afa0279ee90d7269a61c9ca40828647e1202fa55f510c02120e722",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
