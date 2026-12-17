@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797504066,
+ "generated": 1797519986,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.7-opi-isp",
-  "changelog_en": "RapidFi 1.4.7: faster, more reliable Remote access from rapidfi-system.com (one kept-open secure connection, answers sent at once and re-sent after an internet blip, CSS/JS cached by the browser, slower live-data refresh over Remote, Orange Pi pages rendered once). No PPPoE or PisoWiFi user is disconnected.",
-  "changelog_tl": "RapidFi 1.4.7: mas mabilis at mas maaasahang Remote access mula sa rapidfi-system.com (iisang bukas na secure connection, agad naipapadala ang sagot at inuulit pag may internet blip, naka-cache ang CSS/JS sa browser, mas mabagal na live-data refresh sa Remote, isang beses na lang nire-render ang page sa Orange Pi). Walang PPPoE o PisoWiFi user na madidiskonekta.",
+  "version": "1.4.8-opi-isp",
+  "changelog_en": "RapidFi 1.4.8: satellite map for PPPoE account locations (Street map still one click away); Backup / Update is now its own tab below Remote Access; Check update shows a window with a spinner and the update details; Update now shows an Updating window with 0-100% progress and a do-not-turn-off note, then an Update complete alert (OK refreshes the page). No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
+  "changelog_tl": "RapidFi 1.4.8: satellite na ang mapa ng PPPoE accounts (nandiyan pa rin ang Street map); may sariling tab na ang Backup / Update sa ilalim ng Remote Access; ang Check update ay may modal na may spinner at detalye ng update; ang Update now ay may modal na Updating na may 0-100% progress at paalalang huwag patayin ang device, tapos may Update complete na alert (OK = refresh ng page). Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
   "arm": {
-   "url": "RapidFi-update-1.4.7-opi-isp-arm.rfu",
-   "size": 9208683,
-   "b2": "35948968dac63c868333018ecc5afedbd5df97f6e31fb4fbcff10ae7f1dcd7b9",
-   "sha256": "7c84e2f14201b4aacb4783f69b3c44dd8719f2f1a51b8d0ddaaa04530854ee4f",
+   "url": "RapidFi-update-1.4.8-opi-isp-arm.rfu",
+   "size": 9213119,
+   "b2": "f3e50480d8ec1548864ec245d16875a12c466d213b645269516d08731d4604be",
+   "sha256": "8b5359d8adb97c8167cb75e9117c71461bf8c429688ea178d7e1babd1c11e56a",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.4.7-opi-isp-x86_64.rfu",
-   "size": 9423935,
-   "b2": "d9a33a5726d81b6547d00c0bce2d2a295b1176c7f315bd928290e2495c4a161a",
-   "sha256": "b07195b5007b2d46973e3b7795843b5a4b0ef776dd4f32ff19525d7a2cc6a00a",
+   "url": "RapidFi-update-1.4.8-opi-isp-x86_64.rfu",
+   "size": 9429232,
+   "b2": "38dc1d0f648c660a3e4793810df60d8b8d12c3c03d407c4eae26c1757831c327",
+   "sha256": "13ea70155f92a3c6f6b0b02f8229b7c3f9fa939404711a4a7f8f2561292adaa3",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
