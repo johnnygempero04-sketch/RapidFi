@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797484212,
+ "generated": 1797504066,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.6-opi-isp",
-  "changelog_en": "RapidFi 1.4.6: Update now installs the same complete system on Orange Pi and x86 (missing OpenWrt packages added, parity self-check); live Online status; Reboot from rapidfi-system.com; reflashed devices get their license back; Activate License modal (Name, Location, code); sub-vendo Activate License button fixed.",
-  "changelog_tl": "RapidFi 1.4.6: pareho at buo ang system sa Orange Pi at x86 pagkatapos ng Update now (dagdag ang kulang na OpenWrt packages, may parity check); live na Online status; Reboot mula sa rapidfi-system.com; bumabalik ang license ng na-reflash na device; Activate License modal (Name, Location, code); ayos na ang Activate License ng sub-vendo.",
+  "version": "1.4.7-opi-isp",
+  "changelog_en": "RapidFi 1.4.7: faster, more reliable Remote access from rapidfi-system.com (one kept-open secure connection, answers sent at once and re-sent after an internet blip, CSS/JS cached by the browser, slower live-data refresh over Remote, Orange Pi pages rendered once). No PPPoE or PisoWiFi user is disconnected.",
+  "changelog_tl": "RapidFi 1.4.7: mas mabilis at mas maaasahang Remote access mula sa rapidfi-system.com (iisang bukas na secure connection, agad naipapadala ang sagot at inuulit pag may internet blip, naka-cache ang CSS/JS sa browser, mas mabagal na live-data refresh sa Remote, isang beses na lang nire-render ang page sa Orange Pi). Walang PPPoE o PisoWiFi user na madidiskonekta.",
   "x86_64": {
-   "url": "RapidFi-update-1.4.6-opi-isp-gb31-x86_64.rfu",
-   "size": 17025265,
-   "b2": "419c9d5f9df8cd79a64cab32c8a5d9af56dd3d27a0d39c5881a12fe0ce2f203b",
-   "sha256": "3a0c069cbe5b515ce4475877c19ca345a85c8563eae44c7d72d19d4d8ad09c56",
+   "url": "RapidFi-update-1.4.7-opi-isp-gb31-x86_64.rfu",
+   "size": 17200313,
+   "b2": "7ccebd843f252a4b8ff13be10e11266c6d19d5e4c67446a6468f9a1638e2cd23",
+   "sha256": "52ceef783c9e1236771302bccbb1c8b0b2f8fd93504fbf64dd80e87dc93a5061",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
