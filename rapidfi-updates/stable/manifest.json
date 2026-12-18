@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797519986,
+ "generated": 1797563543,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.8-opi-isp",
-  "changelog_en": "RapidFi 1.4.8: satellite map for PPPoE account locations (Street map still one click away); Backup / Update is now its own tab below Remote Access; Check update shows a window with a spinner and the update details; Update now shows an Updating window with 0-100% progress and a do-not-turn-off note, then an Update complete alert (OK refreshes the page). No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
-  "changelog_tl": "RapidFi 1.4.8: satellite na ang mapa ng PPPoE accounts (nandiyan pa rin ang Street map); may sariling tab na ang Backup / Update sa ilalim ng Remote Access; ang Check update ay may modal na may spinner at detalye ng update; ang Update now ay may modal na Updating na may 0-100% progress at paalalang huwag patayin ang device, tapos may Update complete na alert (OK = refresh ng page). Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
+  "version": "1.4.9-opi-isp",
+  "changelog_en": "RapidFi 1.4.9: automatically initialize and start the PisoWiFi service during system boot (executable init and hotplug scripts, auto-initialized config.json if missing, boot-time port bind retry, infinite procd respawn, and verified S96pisowifi boot link). Keeps all 1.4.8 features. No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
+  "changelog_tl": "RapidFi 1.4.9: awtomatiko nang nag-i-initialize at nag-i-start ang PisoWiFi service tuwing system boot (executable init at hotplug scripts, auto-init ng config.json kung kulang, boot-time port retry, tuloy-tuloy na procd respawn, at verified S96pisowifi boot link). Nananatili lahat ng 1.4.8 features. Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
   "arm": {
-   "url": "RapidFi-update-1.4.8-opi-isp-arm.rfu",
-   "size": 9213119,
-   "b2": "f3e50480d8ec1548864ec245d16875a12c466d213b645269516d08731d4604be",
-   "sha256": "8b5359d8adb97c8167cb75e9117c71461bf8c429688ea178d7e1babd1c11e56a",
+   "url": "RapidFi-update-1.4.9-opi-isp-arm.rfu",
+   "size": 9213362,
+   "b2": "a3fd41b93a7cd23ba749dba855d9985fff7770ba54b682b418b6824b21f831c7",
+   "sha256": "06d2b3fa7cf23c41ad900e8de9763522ed01c2155176ef382d7ec3ff18c5b202",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.4.8-opi-isp-x86_64.rfu",
-   "size": 9429232,
-   "b2": "38dc1d0f648c660a3e4793810df60d8b8d12c3c03d407c4eae26c1757831c327",
-   "sha256": "13ea70155f92a3c6f6b0b02f8229b7c3f9fa939404711a4a7f8f2561292adaa3",
+   "url": "RapidFi-update-1.4.9-opi-isp-x86_64.rfu",
+   "size": 9429252,
+   "b2": "0fa8772b05fa9d4227a7c5de5dc3319f0e97248695f8d197e2838db690b7304d",
+   "sha256": "e6ebde78f092fc5a3efe1f67e8b9d7ef6715f955c97bc7baebf7b7ce069c4e6b",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }

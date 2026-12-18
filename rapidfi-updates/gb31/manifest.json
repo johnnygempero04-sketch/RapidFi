@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797519986,
+ "generated": 1797563543,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.8-opi-isp",
-  "changelog_en": "RapidFi 1.4.8: satellite map for PPPoE account locations (Street map still one click away); Backup / Update is now its own tab below Remote Access; Check update shows a window with a spinner and the update details; Update now shows an Updating window with 0-100% progress and a do-not-turn-off note, then an Update complete alert (OK refreshes the page). No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
-  "changelog_tl": "RapidFi 1.4.8: satellite na ang mapa ng PPPoE accounts (nandiyan pa rin ang Street map); may sariling tab na ang Backup / Update sa ilalim ng Remote Access; ang Check update ay may modal na may spinner at detalye ng update; ang Update now ay may modal na Updating na may 0-100% progress at paalalang huwag patayin ang device, tapos may Update complete na alert (OK = refresh ng page). Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
+  "version": "1.4.9-opi-isp",
+  "changelog_en": "RapidFi 1.4.9: automatically initialize and start the PisoWiFi service during system boot (executable init and hotplug scripts, auto-initialized config.json if missing, boot-time port bind retry, infinite procd respawn, and verified S96pisowifi boot link). Keeps all 1.4.8 features. No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
+  "changelog_tl": "RapidFi 1.4.9: awtomatiko nang nag-i-initialize at nag-i-start ang PisoWiFi service tuwing system boot (executable init at hotplug scripts, auto-init ng config.json kung kulang, boot-time port retry, tuloy-tuloy na procd respawn, at verified S96pisowifi boot link). Nananatili lahat ng 1.4.8 features. Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
   "x86_64": {
-   "url": "RapidFi-update-1.4.8-opi-isp-gb31-x86_64.rfu",
-   "size": 17206482,
-   "b2": "6af8f11a7b11a2f531a038de2952f6efb609cc29fa424ad7b3974d83ea3f423b",
-   "sha256": "cfa433b0c080b3d8750f83effc3f6bd2f0f147410fdaa3eff01764108725fc99",
+   "url": "RapidFi-update-1.4.9-opi-isp-gb31-x86_64.rfu",
+   "size": 17206693,
+   "b2": "e5666d51ff59d42d609234c0bb648ce6b51a87d6385e4ea49b70bcf3d3265bd0",
+   "sha256": "af93a1857996ce084370725d78141d50b0ae276a1ab48b4a6a6b41c396a25371",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
