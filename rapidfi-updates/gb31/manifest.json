@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797563543,
+ "generated": 1797578700,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.4.9-opi-isp",
-  "changelog_en": "RapidFi 1.4.9: automatically initialize and start the PisoWiFi service during system boot (executable init and hotplug scripts, auto-initialized config.json if missing, boot-time port bind retry, infinite procd respawn, and verified S96pisowifi boot link). Keeps all 1.4.8 features. No PPPoE or PisoWiFi user is disconnected and no data is deleted.",
-  "changelog_tl": "RapidFi 1.4.9: awtomatiko nang nag-i-initialize at nag-i-start ang PisoWiFi service tuwing system boot (executable init at hotplug scripts, auto-init ng config.json kung kulang, boot-time port retry, tuloy-tuloy na procd respawn, at verified S96pisowifi boot link). Nananatili lahat ng 1.4.8 features. Walang PPPoE o PisoWiFi user na madidiskonekta at walang data na mabubura.",
+  "version": "1.5.0-opi-isp",
+  "changelog_en": "RapidFi 1.5.0: License required-field alert validation, Auto Cloud Backup & Reflash Auto-Restore (preserves saved data and admin login after storage replacement), Insert-Coin background music upload (<=2MB, MP3/OGG/WAV + volume), Live Chat between PisoWiFi users & Admin, default redirect https://rapidfi-system.com (editable), non-blocking <=2min low-time captive reminder (RFC 8910 capport, never cuts internet while time >0), Fleet Telemetry heartbeat + Remote Update + SD/Disk Watchdog, enhanced OTA Auto-Rollback, PPPoE Overdue Payment editor + Billing Receipts + Per-WAN Latency/Failover graph, Sales Dashboard + CSV export, QR Voucher batch printing, Sub-Vendo health/RSSI/Remote OTA, Happy-Hour, Anti-Tethering TTL, and GCash Cashless top-up. Zero data loss or disconnects.",
+  "changelog_tl": "RapidFi 1.5.0: Alert sa kulang na required field sa License Activation, Auto Cloud Backup at Reflash Auto-Restore (hindi mawawala ang data at admin login kahit magpalit ng SD/SSD/NVMe/HDD), upload ng Insert-Coin background music (<=2MB + volume), Live Chat ng PisoWiFi users at Admin, default redirect https://rapidfi-system.com (editable), <=2 min low-time reminder nang hindi napuputol ang internet, Fleet Telemetry + Remote Update + Disk Watchdog, OTA Auto-Rollback, PPPoE Overdue Payment page + Receipts + WAN Latency/Failover graph, Sales Dashboard + CSV, QR Voucher printing, Sub-Vendo health/OTA, Happy-Hour, Anti-Tethering TTL, at GCash Top-Up. Walang disconnect o bura ng data.",
   "x86_64": {
-   "url": "RapidFi-update-1.4.9-opi-isp-gb31-x86_64.rfu",
-   "size": 17206693,
-   "b2": "e5666d51ff59d42d609234c0bb648ce6b51a87d6385e4ea49b70bcf3d3265bd0",
-   "sha256": "af93a1857996ce084370725d78141d50b0ae276a1ab48b4a6a6b41c396a25371",
+   "url": "RapidFi-update-1.5.0-opi-isp-gb31-x86_64.rfu",
+   "size": 9497292,
+   "b2": "58cf2f1f7b471d52db318177b8fae8408a6ee45b67172c86d7ea02887d891851",
+   "sha256": "38667779b91064f8ea8c2eee4904e48432774b00c8d275298f7917e70896f31d",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
