@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797578700,
+ "generated": 1797659473,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.0-opi-isp",
-  "changelog_en": "RapidFi 1.5.0: License required-field alert validation, Auto Cloud Backup & Reflash Auto-Restore (preserves saved data and admin login after storage replacement), Insert-Coin background music upload (<=2MB, MP3/OGG/WAV + volume), Live Chat between PisoWiFi users & Admin, default redirect https://rapidfi-system.com (editable), non-blocking <=2min low-time captive reminder (RFC 8910 capport, never cuts internet while time >0), Fleet Telemetry heartbeat + Remote Update + SD/Disk Watchdog, enhanced OTA Auto-Rollback, PPPoE Overdue Payment editor + Billing Receipts + Per-WAN Latency/Failover graph, Sales Dashboard + CSV export, QR Voucher batch printing, Sub-Vendo health/RSSI/Remote OTA, Happy-Hour, Anti-Tethering TTL, and GCash Cashless top-up. Zero data loss or disconnects.",
-  "changelog_tl": "RapidFi 1.5.0: Alert sa kulang na required field sa License Activation, Auto Cloud Backup at Reflash Auto-Restore (hindi mawawala ang data at admin login kahit magpalit ng SD/SSD/NVMe/HDD), upload ng Insert-Coin background music (<=2MB + volume), Live Chat ng PisoWiFi users at Admin, default redirect https://rapidfi-system.com (editable), <=2 min low-time reminder nang hindi napuputol ang internet, Fleet Telemetry + Remote Update + Disk Watchdog, OTA Auto-Rollback, PPPoE Overdue Payment page + Receipts + WAN Latency/Failover graph, Sales Dashboard + CSV, QR Voucher printing, Sub-Vendo health/OTA, Happy-Hour, Anti-Tethering TTL, at GCash Top-Up. Walang disconnect o bura ng data.",
+  "version": "1.5.1-opi-isp",
+  "changelog_en": "RapidFi 1.5.1: Sub-Vendo Auto-Discovery & One-Click Confirm on /piso/subvendo (removed manual Add button), native /sv/announce, /sv/pair, /sv/poll, /sv/time endpoints with VLAN ID support, live 3s pending board polling, and Sub-Vendo Firmware v2.1.0 compatibility (VLAN ID input 0-4094 + clean RAPIDFI SUBVENDO AP shutdown after Save). Keeps all 1.5.0 features intact. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.1: Automatic Sub-Vendo Discovery at One-Click Confirm sa /piso/subvendo (wala nang manual Add button), native /sv/announce, /sv/pair, /sv/poll, /sv/time na may VLAN ID support, live 3s auto-refresh ng mga naconfigure na sub-vendo, at tugma sa Sub-Vendo Firmware v2.1.0 (may VLAN ID 0-4094 at kusa nang nawawala ang RAPIDFI SUBVENDO WiFi pagka-Save). Buo lahat ng 1.5.0 features. Walang disconnect, walang bura ng data, at buo ang remaining time ng PisoWiFi users.",
   "arm": {
-   "url": "RapidFi-update-1.5.0-opi-isp-arm.rfu",
-   "size": 9270082,
-   "b2": "bacb46db4a61d3811d00257bf6dfd9cb92f4e56f48d02a1695608407c7be05a9",
-   "sha256": "1f7f2d9dbd95f9efa17f6272a4e183c4f454e949938af4a9072ccdcb9183a5f6",
+   "url": "RapidFi-update-1.5.1-opi-isp-arm.rfu",
+   "size": 9284059,
+   "b2": "5ad34e6716242a451d99ba430a4b98ae7cbf6ac130c279c90a396a30c1c9a441",
+   "sha256": "2a2dd72293b6be1f0898bd38103529da6f72113fde0b40fd6f5de45d2567dd2a",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.0-opi-isp-x86_64.rfu",
-   "size": 9492029,
-   "b2": "ae3f01116f0c28218feff2ed9a76a26bd59986e60bcb70a55b65b5628d0928b4",
-   "sha256": "58838cbf6fed26b13b7a5f2e38f452815cc84ac2270a82a6df686a76b8b36c29",
+   "url": "RapidFi-update-1.5.1-opi-isp-x86_64.rfu",
+   "size": 9510768,
+   "b2": "e562d911373f90d374ea50e484bbbed87032f64db60f6c34fece6f577540905c",
+   "sha256": "1aee297da043c4fbd4dafb1e65fbc859c6bb13fd7b7c669aafa1144e8774367b",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
