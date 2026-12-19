@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797686053,
+ "generated": 1797693999,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.3-opi-isp",
-  "changelog_en": "RapidFi 1.5.3: Restored editable Sub-Vendo Authentication Code on /piso/subvendo (save/copy/regenerate, validated on /sv/announce & /sv/pair while keeping confirmed sub-vendos online); fixed /network/vlans Add/Edit Interface dropdown so all system-detected physical Ethernet adapters (Onboard, PCIe, USB, even when DOWN or bridged) appear with bus/driver labels while excluding VLAN sub-interfaces and virtual NICs. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.3: Ibinalik ang editable na Sub-Vendo Authentication Code sa /piso/subvendo para mailagay sa captive portal ng NodeMCU/ESP32/Wemos; inayos ang /network/vlans Add/Edit Interface dropdown para lumabas lahat ng detected na Onboard, PCIe, at USB Ethernet adapters (kahit DOWN o naka-bridge) at hindi kasama ang VLAN sub-interface at virtual NICs. Walang disconnect, walang bura ng data, at buo ang remaining time.",
+  "version": "1.5.4-opi-isp",
+  "changelog_en": "RapidFi 1.5.4: Full end-to-end Sub-Vendo flow (editable Auth Code, real-time /sv/poll relay & /sv/coin crediting, per-Sub-Vendo Today/Total/Coinbox sales with Reset Coinbox, Online/Offline heartbeat & offline alert, 1-to-1 VLAN auto-select & multi-Sub-Vendo customer picker); seamless cross-Sub-Vendo / cross-VLAN WiFi session roaming (global MAC sessions keep remaining time and auto-rebind IP across VLANs, top-up at any Sub-Vendo); crystal-clear /network/vlans hardware-type labels (Onboard LAN, PCIe Ethernet Adapter, USB-to-LAN Adapter). Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.4: Kumpleto at user-friendly na Sub-Vendo flow (editable Auth Code, real-time /sv/poll at /sv/coin, per-Sub-Vendo Today/Total/Coinbox sales at Reset Coinbox, Online/Offline alert, auto-select sa 1-to-1 VLAN at picker kapag maraming Sub-Vendo); tuloy-tuloy na WiFi session/time kahit saang Sub-Vendo o VLAN magkonek ang user (cross-Sub-Vendo roaming); malinaw na hardware-type label sa /network/vlans (Onboard LAN, PCIe Ethernet Adapter, USB-to-LAN Adapter). Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "x86_64": {
-   "url": "RapidFi-update-1.5.3-opi-isp-gb31-x86_64.rfu",
-   "size": 9544488,
-   "b2": "f198af51944b539bb299b3bde1e0362bbcec5f69b665f9cb253f258f922738f5",
-   "sha256": "8a8795150b6c4e2b116057f9b2e4ad1fecceb74525bf0095a780fda06d87b481",
+   "url": "RapidFi-update-1.5.4-opi-isp-gb31-x86_64.rfu",
+   "size": 9562593,
+   "b2": "d39469777a81257dc3063f269662752b670ec9482f5228829c6651c039866ab1",
+   "sha256": "a1aae7a03f7f43bea6a326549688bf6949764bd867c5f7b3d1b6f335c378ffbc",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
