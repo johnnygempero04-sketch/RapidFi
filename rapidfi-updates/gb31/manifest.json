@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797659473,
+ "generated": 1797670878,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.1-opi-isp",
-  "changelog_en": "RapidFi 1.5.1: Sub-Vendo Auto-Discovery & One-Click Confirm on /piso/subvendo (removed manual Add button), native /sv/announce, /sv/pair, /sv/poll, /sv/time endpoints with VLAN ID support, live 3s pending board polling, and Sub-Vendo Firmware v2.1.0 compatibility (VLAN ID input 0-4094 + clean RAPIDFI SUBVENDO AP shutdown after Save). Keeps all 1.5.0 features intact. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.1: Automatic Sub-Vendo Discovery at One-Click Confirm sa /piso/subvendo (wala nang manual Add button), native /sv/announce, /sv/pair, /sv/poll, /sv/time na may VLAN ID support, live 3s auto-refresh ng mga naconfigure na sub-vendo, at tugma sa Sub-Vendo Firmware v2.1.0 (may VLAN ID 0-4094 at kusa nang nawawala ang RAPIDFI SUBVENDO WiFi pagka-Save). Buo lahat ng 1.5.0 features. Walang disconnect, walang bura ng data, at buo ang remaining time ng PisoWiFi users.",
+  "version": "1.5.2-opi-isp",
+  "changelog_en": "RapidFi 1.5.2: Clean physical-only Interface picker on /network/vlans (excludes VLAN sub-interfaces & virtual/shaper/bridge NICs); removed manual portal checkbox on /network/vlans with fully automated portal/DHCP/firewall role management & live usage status; Sub-Vendo v2.2.0 4-field captive portal + passive 802.1Q VLAN auto-detection + one-click Confirm auto-binds existing VLAN or auto-creates a new functional VLAN; added Go Online Remote card above ZeroTier on /piso/remote. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.2: Physical adapters lang ang lalabas sa /network/vlans Interface picker; tinanggal na ang manual portal checkbox at full-auto na ang role/status sa /network/vlans; Sub-Vendo v2.2.0 4-field captive portal + auto-detect ng VLAN at auto-bind/auto-add ng VLAN pag-click ng Confirm; may bagong Go Online Remote card sa itaas ng ZeroTier sa /piso/remote. Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "x86_64": {
-   "url": "RapidFi-update-1.5.1-opi-isp-gb31-x86_64.rfu",
-   "size": 9516078,
-   "b2": "6bffbd5296b60d8d57bd9f46744e9888caa01b8504d147a19b37b795ed0548e4",
-   "sha256": "1a05145ab1af99e5f7b5e3b135c7e9b9900b8add7d35257e557d45216f7e2dc6",
+   "url": "RapidFi-update-1.5.2-opi-isp-gb31-x86_64.rfu",
+   "size": 9526856,
+   "b2": "de58e4d3cbffc090ab1117464d05879f70c96ba1eae940cc73f2d44ee7afc87e",
+   "sha256": "e78d709e11dbe54eef04ffca13c666f8aa34b35bbbf216f13a62f252721788b3",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
