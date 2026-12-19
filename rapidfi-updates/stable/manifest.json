@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797693999,
+ "generated": 1797704229,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.4-opi-isp",
-  "changelog_en": "RapidFi 1.5.4: Full end-to-end Sub-Vendo flow (editable Auth Code, real-time /sv/poll relay & /sv/coin crediting, per-Sub-Vendo Today/Total/Coinbox sales with Reset Coinbox, Online/Offline heartbeat & offline alert, 1-to-1 VLAN auto-select & multi-Sub-Vendo customer picker); seamless cross-Sub-Vendo / cross-VLAN WiFi session roaming (global MAC sessions keep remaining time and auto-rebind IP across VLANs, top-up at any Sub-Vendo); crystal-clear /network/vlans hardware-type labels (Onboard LAN, PCIe Ethernet Adapter, USB-to-LAN Adapter). Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.4: Kumpleto at user-friendly na Sub-Vendo flow (editable Auth Code, real-time /sv/poll at /sv/coin, per-Sub-Vendo Today/Total/Coinbox sales at Reset Coinbox, Online/Offline alert, auto-select sa 1-to-1 VLAN at picker kapag maraming Sub-Vendo); tuloy-tuloy na WiFi session/time kahit saang Sub-Vendo o VLAN magkonek ang user (cross-Sub-Vendo roaming); malinaw na hardware-type label sa /network/vlans (Onboard LAN, PCIe Ethernet Adapter, USB-to-LAN Adapter). Walang disconnect, walang bura ng data, at buo ang remaining time.",
+  "version": "1.5.5-opi-isp",
+  "changelog_en": "RapidFi 1.5.5: Fixed /piso/subvendo where the Save Code, Copy and Regenerate buttons of the Sub-vendo Authentication Code did not work (a broken closing script tag stopped the page script). Every router now has its own default 8-character Authentication Code, shown right away. The Authentication Code can be edited only while there are no confirmed Sub-Vendos: while confirmed Sub-Vendos exist, the code, Save Code and Regenerate are locked (Copy still works), and the router rejects changes; it becomes editable again when all confirmed Sub-Vendos are deleted. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.5: Naayos ang /piso/subvendo kung saan hindi gumagana ang Save Code, Copy at Regenerate ng Sub-vendo Authentication Code (sirang closing script tag ang pumigil sa script ng page). Bawat router ay may sarili nang default 8-character na Authentication Code na agad nakikita. Puwede lang i-edit ang Authentication Code kapag walang confirmed na Sub-Vendo: habang may confirmed na Sub-Vendo, naka-lock ang code, Save Code at Regenerate (gumagana pa rin ang Copy), at tinatanggihan ng router ang pagbabago; puwede na ulit i-edit kapag nabura ang lahat ng confirmed na Sub-Vendo. Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "arm": {
-   "url": "RapidFi-update-1.5.4-opi-isp-arm.rfu",
-   "size": 9318749,
-   "b2": "156db5818ebfa65398594249aeb800199740d80a8c43cbd11246442fcf9f762f",
-   "sha256": "7ae1fe4fba8f18fcaa385870447aa0d3a4bc4582be3289ec61b812089e29eefb",
+   "url": "RapidFi-update-1.5.5-opi-isp-arm.rfu",
+   "size": 9321638,
+   "b2": "6c76f39ec63b39f47251d41af2b643ca5814c7b02620abd4a77287d3924d0468",
+   "sha256": "6c0949d0bb8f29da1d6030ee060bb15529d184c687265a661ff05bd5afcef4f7",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.4-opi-isp-x86_64.rfu",
-   "size": 9557306,
-   "b2": "7ee4303c76f0d083fc52891e71ce4bda7dc3b2df83382f7fc00d2fd5d04fdd20",
-   "sha256": "d937dcb4a4bcd28e3bb4b73de0137519deb949000304b97ba4ebedc134a1a2e1",
+   "url": "RapidFi-update-1.5.5-opi-isp-x86_64.rfu",
+   "size": 9559981,
+   "b2": "f6a1ff051e7212a4f6dfcdc54a7ae39e8edf16b59f9020e7b8ab48f8e93601bd",
+   "sha256": "3c68ecf8677940707804a75c71643c7b311cf59bebc0bb031d37110b0456a7b7",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
