@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797670878,
+ "generated": 1797686053,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.2-opi-isp",
-  "changelog_en": "RapidFi 1.5.2: Clean physical-only Interface picker on /network/vlans (excludes VLAN sub-interfaces & virtual/shaper/bridge NICs); removed manual portal checkbox on /network/vlans with fully automated portal/DHCP/firewall role management & live usage status; Sub-Vendo v2.2.0 4-field captive portal + passive 802.1Q VLAN auto-detection + one-click Confirm auto-binds existing VLAN or auto-creates a new functional VLAN; added Go Online Remote card above ZeroTier on /piso/remote. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.2: Physical adapters lang ang lalabas sa /network/vlans Interface picker; tinanggal na ang manual portal checkbox at full-auto na ang role/status sa /network/vlans; Sub-Vendo v2.2.0 4-field captive portal + auto-detect ng VLAN at auto-bind/auto-add ng VLAN pag-click ng Confirm; may bagong Go Online Remote card sa itaas ng ZeroTier sa /piso/remote. Walang disconnect, walang bura ng data, at buo ang remaining time.",
+  "version": "1.5.3-opi-isp",
+  "changelog_en": "RapidFi 1.5.3: Restored editable Sub-Vendo Authentication Code on /piso/subvendo (save/copy/regenerate, validated on /sv/announce & /sv/pair while keeping confirmed sub-vendos online); fixed /network/vlans Add/Edit Interface dropdown so all system-detected physical Ethernet adapters (Onboard, PCIe, USB, even when DOWN or bridged) appear with bus/driver labels while excluding VLAN sub-interfaces and virtual NICs. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.3: Ibinalik ang editable na Sub-Vendo Authentication Code sa /piso/subvendo para mailagay sa captive portal ng NodeMCU/ESP32/Wemos; inayos ang /network/vlans Add/Edit Interface dropdown para lumabas lahat ng detected na Onboard, PCIe, at USB Ethernet adapters (kahit DOWN o naka-bridge) at hindi kasama ang VLAN sub-interface at virtual NICs. Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "x86_64": {
-   "url": "RapidFi-update-1.5.2-opi-isp-gb31-x86_64.rfu",
-   "size": 9526856,
-   "b2": "de58e4d3cbffc090ab1117464d05879f70c96ba1eae940cc73f2d44ee7afc87e",
-   "sha256": "e78d709e11dbe54eef04ffca13c666f8aa34b35bbbf216f13a62f252721788b3",
+   "url": "RapidFi-update-1.5.3-opi-isp-gb31-x86_64.rfu",
+   "size": 9544488,
+   "b2": "f198af51944b539bb299b3bde1e0362bbcec5f69b665f9cb253f258f922738f5",
+   "sha256": "8a8795150b6c4e2b116057f9b2e4ad1fecceb74525bf0095a780fda06d87b481",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
