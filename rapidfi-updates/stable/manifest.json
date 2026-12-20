@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1797744329,
+ "generated": 1797790063,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.6-opi-isp",
-  "changelog_en": "RapidFi 1.5.6: Unified hardware-detailed interface labels across VLANs, Multi-WAN, PPPoE, Hotspot, PisoWiFi Interfaces and Sub-Vendo (eth0 is shown as Onboard LAN, with the real chip name). New VLANs on Network > VLANs stay plain VLANs and join the PisoWiFi bridge only when added on PisoWiFi > Interfaces or reserved on PisoWiFi > Sub-vendos; removing or releasing them leaves the bridge and keeps the VLAN. Fixed deleting and editing custom-named VLANs (no more 'already exists' after delete and re-add). New Sub-Vendo VLANs (Auto-Bind) card: reserve a VLAN so a Sub-Vendo board with the valid Authentication Code binds automatically; boards on an unreserved VLAN stay Pending for manual Confirm. Delete/Release removes only the reservation. Hotspot is now a sidebar dropdown: Splash (Hotspot) and Expired-Account Payment Reminder. The Connected clients card was removed, and Add/Edit hotspot uses one Interface / VLAN dropdown. Fixed proxied pages whose JavaScript broke on ternary operators. Sub-Vendo Authentication Code rules from 1.5.5 are unchanged. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.6: Iisang hardware-detailed na label ng interface sa VLANs, Multi-WAN, PPPoE, Hotspot, PisoWiFi Interfaces at Sub-Vendo (ang eth0 ay Onboard LAN, kasama ang tunay na pangalan ng chip). Ang bagong VLAN sa Network > VLANs ay nananatiling plain VLAN at sasali lang sa PisoWiFi bridge kapag idinagdag sa PisoWiFi > Interfaces o ni-reserve sa PisoWiFi > Sub-vendos; kapag inalis o ni-release, aalis ito sa bridge pero mananatili ang VLAN. Naayos ang pag-delete at pag-edit ng custom-named na VLAN (wala nang 'already exists' pagkatapos i-delete at i-add ulit). Bagong Sub-Vendo VLANs (Auto-Bind) card: i-reserve ang VLAN para automatic na ma-bind ang Sub-Vendo board na may tamang Authentication Code; ang board sa VLAN na hindi reserved ay mananatiling Pending para sa manual Confirm. Ang Delete/Release ay ang reservation lang ang inaalis. Ang Hotspot ay dropdown na sa sidebar: Splash (Hotspot) at Expired-Account Payment Reminder. Inalis ang Connected clients card, at iisang Interface / VLAN dropdown na ang Add/Edit hotspot. Naayos ang proxied pages na nasisira ang JavaScript sa ternary operators. Hindi binago ang Sub-Vendo Authentication Code rules mula 1.5.5. Walang disconnect, walang bura ng data, at buo ang remaining time.",
+  "version": "1.5.7-opi-isp",
+  "changelog_en": "RapidFi 1.5.7: Default Main Vendo & Sub-Vendo rates (P1=12m, P5=1h, P10=3h, 2/2 Mbps, pausable). Fixed Sub-Vendo relay pin (/sv/poll), removed OTA button from Confirmed Sub-vendos, pre-filled GPIO pin inputs, mutual exclusion between Sub-Vendo VLANs (Auto-Bind) and Portal Interfaces, and auto-removal of reserved VLANs on discovery. Direct 10.0.0.1 (Insert Coin) & 10.0.0.1/admin access from Main Vendo and Sub-Vendo WiFi without IP redirect. Dashboard Total Bandwidth (All WANs) live card, mandatory login OTA update modal, and new System Reboot tab with confirmation modal. Fixed /piso/portal-settings & low-time Insert Coin buttons; removed PPPoE Billing History card. Instant zero-delay coin counter (count++) with live equivalent time, larger highlighted countdown, animated glowing neon blinking Insert Coin button, Show/Hide Carousel toggle, and dedicated Carousel Images (5 slots) tab under Themes. Live Online/Offline-only /piso/users with clickable Total Online/Offline counters and accurate countdown. Silent staggered 3:00 AM Cloud Backup & first-boot Auto-Restore, redesigned PPPoE & Hotspot Payment Reminder with built-in Redesign themes, and Auto Disconnect checkbox in Subscribers Add/Edit. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.7: Default rates sa Main Vendo at Sub-Vendo (P1=12m, P5=1h, P10=3h, 2/2 Mbps, pausable). Naayos ang Sub-Vendo relay pin (/sv/poll), inalis ang OTA button sa Confirmed Sub-vendos, may pre-filled GPIO pin values, mutual exclusion ng Sub-Vendo VLANs (Auto-Bind) at Portal Interfaces, at automatic na naaalis sa Auto-Bind table ang VLAN kapag na-discover na. Direktang 10.0.0.1 (Insert Coin) at 10.0.0.1/admin mula sa Main Vendo at Sub-Vendo WiFi nang hindi nag-iiba ang IP. Bagong Total Bandwidth (All WANs) live card sa Dashboard, mandatory OTA update modal pagka-login, at System Reboot tab na may modal confirmation. Naayos ang mga buttons sa /piso/portal-settings at low-time Insert Coin button; inalis ang PPPoE Billing History card. Instant na coin counter (count++) na walang delay at may live equivalent time, mas malaking countdown, glowing neon at blinking Insert Coin button, Show/Hide Carousel checkbox, at hiwalay na Carousel Images (5 slots) tab sa baba ng Themes. Live Online/Offline lang sa /piso/users na may clickable Total Online/Offline counters at accurate na countdown. Silent staggered 3:00 AM Cloud Backup at first-boot Auto-Restore, bagong PPPoE at Hotspot Payment Reminder designer na may Redesign themes, at Auto Disconnect checkbox sa Subscribers Add/Edit. Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "arm": {
-   "url": "RapidFi-update-1.5.6-opi-isp-arm.rfu",
-   "size": 9347789,
-   "b2": "bf89e7ba31a3468d9892667368fe44acc6c65a92076e8d17f8128d83cab2b9ae",
-   "sha256": "ff9fa55b70d95e0c13db71a7ae091d033644d688e210db169ffa70c1e757a32c",
+   "url": "RapidFi-update-1.5.7-opi-isp-arm.rfu",
+   "size": 9387073,
+   "b2": "fa48c1d9036cdffe9fdda9f41a422f43cd79b42220b7ee28d8a3cab6af61d590",
+   "sha256": "20b28c955c6c6ccddf78f32e57cecd90ab12e215f7af064a16b8dfeb56adbb5a",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.6-opi-isp-x86_64.rfu",
-   "size": 9592485,
-   "b2": "6b02caaa9386487e8d16e986e9bb16f78adaef992e65f9baf4760cd9fbaa5d9b",
-   "sha256": "21566226af90115e9d0249f317a7f68547082ca0ce0a3f5279e3f1fda454a2fa",
+   "url": "RapidFi-update-1.5.7-opi-isp-x86_64.rfu",
+   "size": 9631213,
+   "b2": "491285cd3bcea47b7eea68b130e60fb7dcd9d4647a71168b6d8e74cbc55a0ad4",
+   "sha256": "e235a0e4e68185792b3ee70c66b159ea5d77ab3dadd1e8a319430b14c5e911cd",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
