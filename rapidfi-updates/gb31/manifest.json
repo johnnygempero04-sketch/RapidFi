@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1797704229,
+ "generated": 1797738907,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.5-opi-isp",
-  "changelog_en": "RapidFi 1.5.5: Fixed /piso/subvendo where the Save Code, Copy and Regenerate buttons of the Sub-vendo Authentication Code did not work (a broken closing script tag stopped the page script). Every router now has its own default 8-character Authentication Code, shown right away. The Authentication Code can be edited only while there are no confirmed Sub-Vendos: while confirmed Sub-Vendos exist, the code, Save Code and Regenerate are locked (Copy still works), and the router rejects changes; it becomes editable again when all confirmed Sub-Vendos are deleted. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.5: Naayos ang /piso/subvendo kung saan hindi gumagana ang Save Code, Copy at Regenerate ng Sub-vendo Authentication Code (sirang closing script tag ang pumigil sa script ng page). Bawat router ay may sarili nang default 8-character na Authentication Code na agad nakikita. Puwede lang i-edit ang Authentication Code kapag walang confirmed na Sub-Vendo: habang may confirmed na Sub-Vendo, naka-lock ang code, Save Code at Regenerate (gumagana pa rin ang Copy), at tinatanggihan ng router ang pagbabago; puwede na ulit i-edit kapag nabura ang lahat ng confirmed na Sub-Vendo. Walang disconnect, walang bura ng data, at buo ang remaining time.",
+  "version": "1.5.6-opi-isp",
+  "changelog_en": "RapidFi 1.5.6: Fixed /piso/subvendo where the Save Code, Copy and Regenerate buttons of the Sub-vendo Authentication Code did not work (a broken closing script tag stopped the page script). Every router now has its own default 8-character Authentication Code, shown right away. The Authentication Code can be edited only while there are no confirmed Sub-Vendos: while confirmed Sub-Vendos exist, the code, Save Code and Regenerate are locked (Copy still works), and the router rejects changes; it becomes editable again when all confirmed Sub-Vendos are deleted. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.6: Naayos ang /piso/subvendo kung saan hindi gumagana ang Save Code, Copy at Regenerate ng Sub-vendo Authentication Code (sirang closing script tag ang pumigil sa script ng page). Bawat router ay may sarili nang default 8-character na Authentication Code na agad nakikita. Puwede lang i-edit ang Authentication Code kapag walang confirmed na Sub-Vendo: habang may confirmed na Sub-Vendo, naka-lock ang code, Save Code at Regenerate (gumagana pa rin ang Copy), at tinatanggihan ng router ang pagbabago; puwede na ulit i-edit kapag nabura ang lahat ng confirmed na Sub-Vendo. Walang disconnect, walang bura ng data, at buo ang remaining time.",
   "x86_64": {
-   "url": "RapidFi-update-1.5.5-opi-isp-gb31-x86_64.rfu",
-   "size": 9565310,
-   "b2": "4aa616bd70b64799ff0f9fba35a17d2ad924c713de679ebefc547b3134fa9b8b",
-   "sha256": "225dea3e5b0d4cc9e174587ed49bc841b8c53cd335355fc2052f654a9c51f912",
+   "url": "RapidFi-update-1.5.6-opi-isp-gb31-x86_64.rfu",
+   "size": 9596280,
+   "b2": "d4a18d3297bd869ce459866b26cba1098ba4c4ba36948fa1613ac0aed1b17301",
+   "sha256": "1c05987af8e63dab281f8fc8f3fa5dedfeb8c21bd322a13d2d56b3e37a4a9c18",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
