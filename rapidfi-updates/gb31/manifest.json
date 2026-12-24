@@ -1,18 +1,18 @@
 {
  "product": "jktech-gb31",
  "channel": "gb31",
- "generated": 1798090677,
+ "generated": 1798092985,
  "min_supported": "1.3.30-gb31",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.12-opi-isp",
-  "changelog_en": "RapidFi 1.5.12: (1) Online update from older versions: fixed the update window that stayed at 97% when updating from an older version (1.5.7, 1.5.8, 1.5.9), for example 1.5.8-opi-isp to 1.5.11-opi-isp on x86. The update itself finished correctly, but the old Dashboard 'Update Now' window only recognized the old success word 'ok', while the updater reports 'done', so it never showed completion. The router now reports the finished update in the form the old Dashboard window understands, so updating from ANY older version (1.5.0-1.5.9) as well as 1.5.10/1.5.11 reaches 100% and shows Update complete without getting stuck at 97%. The Backup & Update page keeps working exactly as before, and the closable update prompt (x, Later, Escape, click outside) is unchanged. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.12: (1) Online update mula sa lumang version: naayos ang update window na naiiwan sa 97% kapag nag-a-update mula sa lumang version (1.5.7, 1.5.8, 1.5.9), halimbawa mula 1.5.8-opi-isp papunta sa 1.5.11-opi-isp sa x86. Tapos na talaga ang update, pero ang lumang 'Update Now' window sa Dashboard ay 'ok' lang ang kinikilala bilang tagumpay, samantalang 'done' ang ibinibigay ng updater, kaya hindi nito ipinakita na tapos na. Ibinibigay na ngayon ng router ang tapos na update sa paraang naiintindihan ng lumang Dashboard window, kaya ang pag-update mula sa KAHIT ANONG lumang version (1.5.0-1.5.9) pati na 1.5.10/1.5.11 ay umaabot sa 100% at nagpapakita ng Update complete nang hindi naiiwan sa 97%. Gumagana pa rin nang eksakto gaya ng dati ang Backup & Update page, at hindi binago ang update prompt na puwedeng isara (x, Later, Escape, click sa labas). Walang disconnect, walang bura ng data, at buo ang natitirang oras ng PisoWiFi users.",
+  "version": "1.5.13-opi-isp",
+  "changelog_en": "RapidFi 1.5.13: (1) Online update on x86: fixed the update that stopped at 97% (Health check) and rolled back with 'Health check failed (PisoWiFi :80 portal not answering)' when updating from an older version such as 1.5.8-opi-isp. The old updater checks the PisoWiFi portal at the configured portal IP and then at 127.0.0.1; when the configured portal IP was not assigned on the router, the check at 127.0.0.1 was refused by the portal, so a healthy portal was reported as not answering. The PisoWiFi portal now answers status checks from the router itself, so the update from ANY older version finishes and passes its health check. Includes all fixes of 1.5.12. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.13: (1) Online update sa x86: naayos ang update na humihinto sa 97% (Health check) at nag-ro-rollback na may 'Health check failed (PisoWiFi :80 portal not answering)' kapag nag-a-update mula sa lumang version gaya ng 1.5.8-opi-isp. Chine-check ng lumang updater ang PisoWiFi portal sa naka-configure na portal IP at pagkatapos ay sa 127.0.0.1; kapag hindi naka-assign sa router ang naka-configure na portal IP, tinatanggihan ng portal ang check sa 127.0.0.1, kaya ang gumaganang portal ay naiulat na hindi sumasagot. Sumasagot na ngayon ang PisoWiFi portal sa status check mula mismo sa router, kaya natatapos at pumapasa sa health check ang update mula sa KAHIT ANONG lumang version. Kasama ang lahat ng ayos ng 1.5.12. Walang disconnect, walang bura ng data, at buo ang natitirang oras ng PisoWiFi users.",
   "x86_64": {
-   "url": "RapidFi-update-1.5.12-opi-isp-gb31-x86_64.rfu",
-   "size": 9687164,
-   "b2": "03ca66585b47bb69e204851546838b673371ca7f812b65def93c6abacbe88596",
-   "sha256": "bc665c3f9ab643a0c5e7b954af8ad5ece7af8da59790d37175842d3913c300c4",
+   "url": "RapidFi-update-1.5.13-opi-isp-gb31-x86_64.rfu",
+   "size": 9687007,
+   "b2": "a96c20874a6729a1cf8420f9063742062fbff6b16f346bea71b65472a386dc48",
+   "sha256": "1390beb3e34be9382886cf32203106fad7075eb4aea21b903d2a686917a08b1b",
    "min_from": "1.3.30-gb31",
    "restart": "manager+pisowifi"
   }
