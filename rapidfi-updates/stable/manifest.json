@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1798077650,
+ "generated": 1798085002,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.10-opi-isp",
-  "changelog_en": "RapidFi 1.5.10: (1) RapidFi Update: fixed the Dashboard update window that stayed at 97% after the update had finished. It now detects the finished update (and the new version after the manager restart or a new sign-in) and shows 100% Update complete. The update prompt can now be closed with the x button, Later, Escape or by clicking outside; the choice is remembered for this browser session, and the update stays available anytime in Backup & Update. (2) Insert Coin portal: the Main Vendo and every Sub-Vendo now always show their own rates. Sub-Vendos from older versions that had no rates of their own get the default rates (P1 = 12 min, P5 = 1 hour, P10 = 3 hours), and each Sub-Vendo keeps separate rates editable in admin. No more 'No rates configured' when rates exist. (3) Login page: new RapidFi live animated design (moving network background, glass card), RapidFi ISP & PisoWiFi Manager details, Live System status, version badge, show/hide password button, idle sign-out notice, and a clickable (c) RapidFi link to https://rapidfi-system.com/. (4) Sub-Vendos: new Pinpoint Map. Pin each Sub-Vendo on the map (click the map, type or paste coordinates, or Use My Location) with an optional address/landmark; all pinned Sub-Vendos are shown with Online (green) / Offline (red) pins showing name, VLAN, IP and today's sales. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.10: (1) RapidFi Update: naayos ang update window sa Dashboard na naiiwan sa 97% kahit tapos na ang update. Nakikita na nito ang tapos na update (at ang bagong version pagkatapos mag-restart ang manager o mag-sign in ulit) at ipinapakita ang 100% Update complete. Puwede nang isara ang update prompt gamit ang x button, Later, Escape o pag-click sa labas; natatandaan ang pinili sa browser session na ito, at available pa rin ang update kahit kailan sa Backup & Update. (2) Insert Coin portal: laging ipinapakita na ngayon ng Main Vendo at ng bawat Sub-Vendo ang sarili nilang rates. Ang mga Sub-Vendo mula sa lumang version na walang sariling rates ay nabibigyan ng default rates (P1 = 12 min, P5 = 1 hour, P10 = 3 hours), at hiwalay ang rates ng bawat Sub-Vendo na puwedeng i-edit sa admin. Wala nang 'No rates configured' kung may rates. (3) Login page: bagong RapidFi live animated design (gumagalaw na network background, glass card), RapidFi ISP & PisoWiFi Manager details, Live System status, version badge, show/hide password button, paalala kapag na-sign out dahil sa idle, at clickable na (c) RapidFi link papunta sa https://rapidfi-system.com/. (4) Sub-Vendos: bagong Pinpoint Map. I-pin ang bawat Sub-Vendo sa mapa (i-click ang mapa, i-type o i-paste ang coordinates, o Use My Location) na may optional na address/landmark; lahat ng naka-pin na Sub-Vendo ay ipinapakita na may Online (green) / Offline (red) na pin, kasama ang pangalan, VLAN, IP at benta ngayong araw. Walang disconnect, walang bura ng data, at buo ang natitirang oras ng PisoWiFi users.",
+  "version": "1.5.11-opi-isp",
+  "changelog_en": "RapidFi 1.5.11: (1) PisoWiFi internet fix: fixed the problem where the session/remaining time was already running on the Insert Coin portal but Main Vendo and Sub-Vendo clients had no internet. Anti-tethering was dropping normal Android, iPhone/iOS, Linux (TTL 64) and Windows (TTL 128) clients because their TTL is lowered by 1 when passing through the router. Authorized clients now get internet normally, while tethering is still blocked and unpaid clients still have no internet. (2) Multi-WAN: fixed PPPoE WAN on /network/multi-wan that was refused with 'already in use' when the physical port also carries VLANs. PPPoE WAN now works both WITHOUT VLAN (plain interface, e.g. eth1) and WITH VLAN (e.g. eth1.100), and shows correctly in WAN status and traffic. (3) PPPoE Server: fixed the Delete button on /network/pppoe-server that did nothing. Delete now removes only that PPPoE server instance and stops only its own process; other PPPoE servers and their clients stay connected. A deleted VLAN immediately becomes Available again on /network/vlans. The PPPoE server can now be added on both VLAN interfaces (ethX.VID) and non-VLAN interfaces (physical ports or bridges such as br-lan). AC Name and Service Name now default to RAPIDFI (still editable). Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
+  "changelog_tl": "RapidFi 1.5.11: (1) Ayos sa internet ng PisoWiFi: naayos ang problema kung saan tumatakbo na ang session/remaining time sa Insert Coin portal pero walang internet ang mga client ng Main Vendo at Sub-Vendo. Hinaharangan ng anti-tethering ang normal na Android, iPhone/iOS, Linux (TTL 64) at Windows (TTL 128) na clients dahil nababawasan ng 1 ang TTL nila pagdaan sa router. Normal nang nakakainternet ang mga authorized na client, blocked pa rin ang tethering, at walang internet pa rin ang hindi pa bayad. (2) Multi-WAN: naayos ang PPPoE WAN sa /network/multi-wan na tinatanggihan ng 'already in use' kapag may mga VLAN din ang physical port. Gumagana na ang PPPoE WAN kapwa WALANG VLAN (plain interface, hal. eth1) at MAY VLAN (hal. eth1.100), at tama na ang WAN status at traffic. (3) PPPoE Server: naayos ang Delete button sa /network/pppoe-server na walang nangyayari. Ang Delete ay nagtatanggal na lang ng PPPoE server instance na iyon at pinapatay lang ang sarili nitong process; nananatiling konektado ang ibang PPPoE servers at ang kanilang mga client. Ang naburang VLAN ay agad nagiging Available ulit sa /network/vlans. Puwede nang magdagdag ng PPPoE server sa VLAN interface (ethX.VID) at sa non-VLAN interface (physical port o bridge gaya ng br-lan). Ang AC Name at Service Name ay default nang RAPIDFI (puwede pa ring baguhin). Walang disconnect, walang bura ng data, at buo ang natitirang oras ng PisoWiFi users.",
   "arm": {
-   "url": "RapidFi-update-1.5.10-opi-isp-arm.rfu",
-   "size": 9431012,
-   "b2": "1e7bbcddfa3fc85a2c3bb50d4a01c6ac8e8a578e2b8f7b6db5a14b9d9612c5cc",
-   "sha256": "5e6e7b4893e607890bca7a70dc7d7f15056ec4a7e51c42b631d30865f46db4dc",
+   "url": "RapidFi-update-1.5.11-opi-isp-arm.rfu",
+   "size": 9434823,
+   "b2": "ca4e3af64b2a416ec7393b3d83cd5baa8cfbf62ba29792d84f13d356e1528c2b",
+   "sha256": "fc2268684070d8c61e40f956891a4d8fb26544762cae0051d20b21d708fb148e",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.10-opi-isp-x86_64.rfu",
-   "size": 9677111,
-   "b2": "e3f998541e80494cab8c74f36d0ba634301af08cd2fc1c12bb047eb31ca7adcd",
-   "sha256": "8b245a8acf4804909fd22123b6d9fda2f3cd8f812aee7024057a36d147a3f00e",
+   "url": "RapidFi-update-1.5.11-opi-isp-x86_64.rfu",
+   "size": 9682023,
+   "b2": "20c762c03c04adde2347461be8ea7a2e077e5e1f413ca5576c4fe395b9059d0d",
+   "sha256": "5de78c48ebb3a5be261dd02ca4e072cf26a34943a6e64c5a6b1a096ed736bafa",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
