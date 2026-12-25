@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1798092985,
+ "generated": 1798174540,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.13-opi-isp",
-  "changelog_en": "RapidFi 1.5.13: (1) Online update on x86: fixed the update that stopped at 97% (Health check) and rolled back with 'Health check failed (PisoWiFi :80 portal not answering)' when updating from an older version such as 1.5.8-opi-isp. The old updater checks the PisoWiFi portal at the configured portal IP and then at 127.0.0.1; when the configured portal IP was not assigned on the router, the check at 127.0.0.1 was refused by the portal, so a healthy portal was reported as not answering. The PisoWiFi portal now answers status checks from the router itself, so the update from ANY older version finishes and passes its health check. Includes all fixes of 1.5.12. Zero data loss, zero disconnects, PisoWiFi remaining time preserved.",
-  "changelog_tl": "RapidFi 1.5.13: (1) Online update sa x86: naayos ang update na humihinto sa 97% (Health check) at nag-ro-rollback na may 'Health check failed (PisoWiFi :80 portal not answering)' kapag nag-a-update mula sa lumang version gaya ng 1.5.8-opi-isp. Chine-check ng lumang updater ang PisoWiFi portal sa naka-configure na portal IP at pagkatapos ay sa 127.0.0.1; kapag hindi naka-assign sa router ang naka-configure na portal IP, tinatanggihan ng portal ang check sa 127.0.0.1, kaya ang gumaganang portal ay naiulat na hindi sumasagot. Sumasagot na ngayon ang PisoWiFi portal sa status check mula mismo sa router, kaya natatapos at pumapasa sa health check ang update mula sa KAHIT ANONG lumang version. Kasama ang lahat ng ayos ng 1.5.12. Walang disconnect, walang bura ng data, at buo ang natitirang oras ng PisoWiFi users.",
+  "version": "1.5.14-opi-isp",
+  "changelog_en": "RapidFi 1.5.14: (1) Multi-AP (same/different SSID), Wireless Bridge/Repeater, and Random MAC session persistence: every paid/active/paused PisoWiFi session now gets a persistent browser Session Token (cookie + localStorage) that automatically rebinds the remaining time when a phone changes AP, SSID, repeater/bridge MAC, or Random MAC \u2014 strictly 1 active device per session (old MAC is immediately revoked). Includes a subtle 1-tap Resume Code + 'Resume Time / Lost Time?' fallback for Incognito or mini captive-portal popups across all 21 themes. (2) Smart Auto-Pause with credit-back: uses active ARP reachability probes + traffic checks so reading/buffering never falsely pauses, and pauses shortly after WiFi is turned off (default 12s grace, configurable) while crediting back the unreachable window (~1s net loss). (3) Brownout / power outage protection: saves exact remaining_sec atomically every ~18s (SD-card safe) with kernel boot_id tracking. Normal service restarts/OTA keep running sessions active with zero disconnects, while power-outage reboots restore sessions PAUSED with their exact saved remaining time intact. Includes all fixes of 1.5.13 (x86 loopback OTA health check fix).",
+  "changelog_tl": "RapidFi 1.5.14: (1) Multi-AP (pareho o magkaibang SSID), Wireless Bridge/Repeater, at Random MAC session persistence: bawat PisoWiFi session ay may persistent browser Session Token (cookie + localStorage) na kusang naglilipat (auto-rebind) ng natitirang oras kapag nagpalit ng AP, SSID, repeater/bridge MAC, o Random MAC \u2014 1 active device lang per session (tinatanggal agad ang lumang MAC). May 1-tap Resume Code at 'Resume Time / Lost Time?' fallback din para sa Incognito o mini captive-portal popup sa lahat ng 21 themes. (2) Smart Auto-Pause na may credit-back: gumagamit ng active ARP reachability probe + traffic check para hindi maputol habang nagbabasa o nagbu-buffer, pero nagpo-pause agad pagka-off ng WiFi (default 12s grace, configurable) at ibinabalik ang wait time (~1 second lang ang net bawas). (3) Brownout / power outage protection: SD-card safe ang pag-save (every ~18s + boot_id tracking). Sa normal restart/OTA, tuloy-tuloy ang users nang walang disconnect; pagbalik ng kuryente galing brownout, naka-PAUSE at buo ang eksaktong natitirang oras nila. Kasama ang lahat ng ayos ng 1.5.13 (x86 loopback OTA health check fix).",
   "arm": {
-   "url": "RapidFi-update-1.5.13-opi-isp-arm.rfu",
-   "size": 9434501,
-   "b2": "2ace4632e45b823503025b3cecb4a51ff65c3a0f0972ad6528f6bbf4b013a747",
-   "sha256": "0282152d8492bc43c9c5a5eef9c67ae2383a85d46b9fa6c7bb6dd097a14bba89",
+   "url": "RapidFi-update-1.5.14-opi-isp-arm.rfu",
+   "size": 9451131,
+   "b2": "5f7991ddd1e9110421767740fae17edc6d066934f9f38dba05deac669a141219",
+   "sha256": "709127c38716aa133c0fc964ccd80a93faa31fd6e476716430fcac93e49916df",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.13-opi-isp-x86_64.rfu",
-   "size": 9681777,
-   "b2": "2b9b66fffb418f8fadd2226f0183609081ba297e4a0d475461f3305c37c8879d",
-   "sha256": "efe878e57929b8deb598c917c80cfd9f1dc24adbbadc3809d6cf567645d1623c",
+   "url": "RapidFi-update-1.5.14-opi-isp-x86_64.rfu",
+   "size": 9702514,
+   "b2": "a0ff69364cfe1d0374257fdb93fbfaccc288683bec197c4332652da494231bee",
+   "sha256": "35bbcb944ef40ea3f12491aeb13f39a6a9566f5d1980e5bdf970a425c4ad2ebc",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
