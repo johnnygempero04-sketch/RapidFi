@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1798174540,
+ "generated": 1798265735,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.14-opi-isp",
-  "changelog_en": "RapidFi 1.5.14: (1) Multi-AP (same/different SSID), Wireless Bridge/Repeater, and Random MAC session persistence: every paid/active/paused PisoWiFi session now gets a persistent browser Session Token (cookie + localStorage) that automatically rebinds the remaining time when a phone changes AP, SSID, repeater/bridge MAC, or Random MAC \u2014 strictly 1 active device per session (old MAC is immediately revoked). Includes a subtle 1-tap Resume Code + 'Resume Time / Lost Time?' fallback for Incognito or mini captive-portal popups across all 21 themes. (2) Smart Auto-Pause with credit-back: uses active ARP reachability probes + traffic checks so reading/buffering never falsely pauses, and pauses shortly after WiFi is turned off (default 12s grace, configurable) while crediting back the unreachable window (~1s net loss). (3) Brownout / power outage protection: saves exact remaining_sec atomically every ~18s (SD-card safe) with kernel boot_id tracking. Normal service restarts/OTA keep running sessions active with zero disconnects, while power-outage reboots restore sessions PAUSED with their exact saved remaining time intact. Includes all fixes of 1.5.13 (x86 loopback OTA health check fix).",
-  "changelog_tl": "RapidFi 1.5.14: (1) Multi-AP (pareho o magkaibang SSID), Wireless Bridge/Repeater, at Random MAC session persistence: bawat PisoWiFi session ay may persistent browser Session Token (cookie + localStorage) na kusang naglilipat (auto-rebind) ng natitirang oras kapag nagpalit ng AP, SSID, repeater/bridge MAC, o Random MAC \u2014 1 active device lang per session (tinatanggal agad ang lumang MAC). May 1-tap Resume Code at 'Resume Time / Lost Time?' fallback din para sa Incognito o mini captive-portal popup sa lahat ng 21 themes. (2) Smart Auto-Pause na may credit-back: gumagamit ng active ARP reachability probe + traffic check para hindi maputol habang nagbabasa o nagbu-buffer, pero nagpo-pause agad pagka-off ng WiFi (default 12s grace, configurable) at ibinabalik ang wait time (~1 second lang ang net bawas). (3) Brownout / power outage protection: SD-card safe ang pag-save (every ~18s + boot_id tracking). Sa normal restart/OTA, tuloy-tuloy ang users nang walang disconnect; pagbalik ng kuryente galing brownout, naka-PAUSE at buo ang eksaktong natitirang oras nila. Kasama ang lahat ng ayos ng 1.5.13 (x86 loopback OTA health check fix).",
+  "version": "1.5.15-opi-isp",
+  "changelog_en": "RapidFi 1.5.15: Admin access from the upstream router LAN. When your computer/laptop and the RapidFi system are connected to the same router, you can now open the RapidFi admin at http://<RapidFi IP address from the router>/admin (port 80). Allowed only for private/CGNAT addresses (10.x, 172.16-31.x, 192.168.x, 100.64-127.x), so the admin is not exposed on a public WAN IP. Applied live and kept after reboot/firewall reload, without restarting the firewall, PPPoE or dnsmasq. 10.0.0.1 (client portal) and 10.0.0.1/admin keep working as before. Includes all features and fixes of 1.5.14.",
+  "changelog_tl": "RapidFi 1.5.15: Admin access mula sa upstream router LAN. Kapag ang computer/laptop mo at ang RapidFi system ay nakakonekta sa iisang router, mabubuksan mo na ang RapidFi admin sa http://<IP address ng RapidFi mula sa router>/admin (port 80). Para lang sa private/CGNAT addresses (10.x, 172.16-31.x, 192.168.x, 100.64-127.x), kaya hindi nakalantad ang admin kapag public ang WAN IP. Live itong ina-apply at nananatili pagkatapos mag-reboot o mag-reload ang firewall, nang hindi nire-restart ang firewall, PPPoE o dnsmasq. Gumagana pa rin gaya ng dati ang 10.0.0.1 (client portal) at 10.0.0.1/admin. Kasama ang lahat ng feature at ayos ng 1.5.14.",
   "arm": {
-   "url": "RapidFi-update-1.5.14-opi-isp-arm.rfu",
-   "size": 9451131,
-   "b2": "5f7991ddd1e9110421767740fae17edc6d066934f9f38dba05deac669a141219",
-   "sha256": "709127c38716aa133c0fc964ccd80a93faa31fd6e476716430fcac93e49916df",
+   "url": "RapidFi-update-1.5.15-opi-isp-arm.rfu",
+   "size": 9455097,
+   "b2": "0f904c4913f243dd774763f58a178e435cd75c2c79f8ffa724ba5a2dd607b6f6",
+   "sha256": "531d3bcc1f007c9d99619b297219b288df5e8371affa3deef1b3c168a6460b78",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.14-opi-isp-x86_64.rfu",
-   "size": 9702514,
-   "b2": "a0ff69364cfe1d0374257fdb93fbfaccc288683bec197c4332652da494231bee",
-   "sha256": "35bbcb944ef40ea3f12491aeb13f39a6a9566f5d1980e5bdf970a425c4ad2ebc",
+   "url": "RapidFi-update-1.5.15-opi-isp-x86_64.rfu",
+   "size": 9706114,
+   "b2": "854589a078c5d5dc2de8bc5d5921d996f328e091d4960e87c2dfa578b0a84d6b",
+   "sha256": "07754a2df8873bf6eb0f828f83a6c93197150f4cf843949638ef835e685acf5f",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
