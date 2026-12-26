@@ -3,12 +3,24 @@
 import hashlib
 import json
 import os
+import socket
 import subprocess
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+# GitHub Actions ubuntu-latest has no IPv6 route. Prefer IPv4 so AAAA records
+# (Hostinger hCDN) do not fail with Errno 101 Network is unreachable.
+_orig_getaddrinfo = socket.getaddrinfo
+
+def _ipv4_getaddrinfo(host, port, family=0, type=0, proto=0, flags=0):
+    if family in (0, socket.AF_UNSPEC, socket.AF_INET6):
+        family = socket.AF_INET
+    return _orig_getaddrinfo(host, port, family, type, proto, flags)
+
+socket.getaddrinfo = _ipv4_getaddrinfo
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -45,6 +57,19 @@ def log(msg):
     del logs[:-200]
 
 
+RETRY_DELAYS = (2, 4, 8)  # 4 attempts total
+
+
+def _transient_http(code):
+    return code == 429 or code >= 500
+
+
+def _sleep_retry(attempt, why):
+    delay = RETRY_DELAYS[attempt]
+    print("retry %d/%d in %ss: %s" % (attempt + 1, len(RETRY_DELAYS), delay, why), flush=True)
+    time.sleep(delay)
+
+
 def api(action, method="GET", data=None, query=None, raw=None, timeout=120):
     if not SECRET:
         raise RuntimeError("RAPIDFI_SYNC_SECRET is not set")
@@ -64,21 +89,39 @@ def api(action, method="GET", data=None, query=None, raw=None, timeout=120):
     elif data is not None:
         body = json.dumps(data).encode()
         headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=body, headers=headers, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            payload = resp.read()
-            code = resp.status
-    except urllib.error.HTTPError as e:
-        payload = e.read()
-        code = e.code
-    try:
-        parsed = json.loads(payload.decode("utf-8", "replace"))
-    except Exception:
-        parsed = {"ok": False, "error": payload[:200].decode("utf-8", "replace")}
-    if code >= 400 or not parsed.get("ok", False):
-        raise RuntimeError("API %s failed HTTP %s: %s" % (action, code, parsed.get("error", parsed)))
-    return parsed
+    last_err = None
+    attempts = len(RETRY_DELAYS) + 1
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, data=body, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                payload = resp.read()
+                code = resp.status
+        except urllib.error.HTTPError as e:
+            payload = e.read()
+            code = e.code
+            if _transient_http(code) and attempt < len(RETRY_DELAYS):
+                _sleep_retry(attempt, "API %s HTTP %s" % (action, code))
+                continue
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last_err = e
+            if attempt < len(RETRY_DELAYS):
+                _sleep_retry(attempt, "API %s network error: %s" % (action, e))
+                continue
+            raise
+        try:
+            parsed = json.loads(payload.decode("utf-8", "replace"))
+        except Exception:
+            parsed = {"ok": False, "error": payload[:200].decode("utf-8", "replace")}
+        if _transient_http(code) and attempt < len(RETRY_DELAYS):
+            _sleep_retry(attempt, "API %s HTTP %s" % (action, code))
+            continue
+        if code >= 400 or not parsed.get("ok", False):
+            raise RuntimeError("API %s failed HTTP %s: %s" % (action, code, parsed.get("error", parsed)))
+        return parsed
+    if last_err is not None:
+        raise last_err
+    raise RuntimeError("API %s failed after retries" % action)
 
 
 def progress(**kw):
@@ -91,13 +134,33 @@ def progress(**kw):
 
 
 def download(url, dest):
-    req = urllib.request.Request(url, headers={"User-Agent": "RapidFi-Image-Sync"})
-    with urllib.request.urlopen(req, timeout=180) as resp, open(dest, "wb") as out:
-        while True:
-            chunk = resp.read(1 << 20)
-            if not chunk:
-                break
-            out.write(chunk)
+    last_err = None
+    attempts = len(RETRY_DELAYS) + 1
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, headers={"User-Agent": "RapidFi-Image-Sync"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as resp, open(dest, "wb") as out:
+                while True:
+                    chunk = resp.read(1 << 20)
+                    if not chunk:
+                        break
+                    out.write(chunk)
+            return
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if _transient_http(e.code) and attempt < len(RETRY_DELAYS):
+                _sleep_retry(attempt, "download HTTP %s" % e.code)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            last_err = e
+            if attempt < len(RETRY_DELAYS):
+                _sleep_retry(attempt, "download network error: %s" % e)
+                continue
+            raise
+    if last_err is not None:
+        raise last_err
+    raise RuntimeError("download failed after retries")
 
 
 def sha256_file(path):
