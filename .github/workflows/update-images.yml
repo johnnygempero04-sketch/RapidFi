@@ -1,0 +1,50 @@
+name: Update RapidFi images
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = download, patch and verify only; do not replace hosted images"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      force:
+        description: "true = rebuild even if the hosted version already matches"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+concurrency:
+  group: rapidfi-img-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install image tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq squashfs-tools e2fsprogs dosfstools pigz
+
+      - name: Patch hosted images
+        env:
+          RAPIDFI_SYNC_SECRET: ${{ secrets.RAPIDFI_SYNC_SECRET }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          API: https://rapidfi-system.com/img-sync-api.php
+        run: python3 scripts/github_img_sync.py
