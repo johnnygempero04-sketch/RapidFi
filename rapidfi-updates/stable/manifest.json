@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1798265735,
+ "generated": 1798269129,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.15-opi-isp",
-  "changelog_en": "RapidFi 1.5.15: Admin access from the upstream router LAN. When your computer/laptop and the RapidFi system are connected to the same router, you can now open the RapidFi admin at http://<RapidFi IP address from the router>/admin (port 80). Allowed only for private/CGNAT addresses (10.x, 172.16-31.x, 192.168.x, 100.64-127.x), so the admin is not exposed on a public WAN IP. Applied live and kept after reboot/firewall reload, without restarting the firewall, PPPoE or dnsmasq. 10.0.0.1 (client portal) and 10.0.0.1/admin keep working as before. Includes all features and fixes of 1.5.14.",
-  "changelog_tl": "RapidFi 1.5.15: Admin access mula sa upstream router LAN. Kapag ang computer/laptop mo at ang RapidFi system ay nakakonekta sa iisang router, mabubuksan mo na ang RapidFi admin sa http://<IP address ng RapidFi mula sa router>/admin (port 80). Para lang sa private/CGNAT addresses (10.x, 172.16-31.x, 192.168.x, 100.64-127.x), kaya hindi nakalantad ang admin kapag public ang WAN IP. Live itong ina-apply at nananatili pagkatapos mag-reboot o mag-reload ang firewall, nang hindi nire-restart ang firewall, PPPoE o dnsmasq. Gumagana pa rin gaya ng dati ang 10.0.0.1 (client portal) at 10.0.0.1/admin. Kasama ang lahat ng feature at ayos ng 1.5.14.",
+  "version": "1.5.16-opi-isp",
+  "changelog_en": "RapidFi 1.5.16: Fixed VLAN DHCP and captive portal on /piso/interfaces for tagged APs/ONUs (HG8145V5, Comfast, TP-Link, etc.). All portal VLANs (portal_vlans and network.piso_dev.ports, including custom-named 802.1Q VLANs) are now automatically restored UP and re-attached to br-piso across reboots, netifd reloads, and link bounces. Enabled Linux bridge port isolation (isolated on) and instant forwarding (stp_state 0, forward_delay 0) on br-piso so multi-VLAN and untagged+tagged AP trunks never echo DHCP/ARP across VLANs or flap MAC tables. Also ensures br-piso DHCP/DNS/:80/:2080 fw4 input rules are always present, avoids duplicate UCI 802.1Q device sections, and adds a physical adapter dropdown for New VLAN ID... in /piso/interfaces. Includes all features and fixes of 1.5.15 (WAN private-subnet <router-ip>/admin access).",
+  "changelog_tl": "RapidFi 1.5.16: Inayos ang VLAN DHCP at captive portal sa /piso/interfaces para sa mga naka-VLAN na AP/ONU (HG8145V5, Comfast, TP-Link, atbp.). Awtomatiko nang ibinabalik na UP at naka-attach sa br-piso ang lahat ng portal VLANs (portal_vlans at network.piso_dev.ports, pati custom-named 802.1Q VLANs) kahit pagkatapos mag-reboot, mag-netifd reload, o mag-link bounce. Naka-ON na ang Linux bridge port isolation (isolated on) at instant forwarding (stp_state 0, forward_delay 0) sa br-piso para hindi mag-echo ang DHCP/ARP sa ibang VLAN at hindi mag-MAC flap ang mga multi-VLAN/trunked APs. Sinisiguro ring laging nandoon ang br-piso DHCP/DNS/:80/:2080 rules sa fw4, iniiwasan ang duplicate UCI 802.1Q device sections, at ginawang dropdown ng physical adapters ang Parent sa New VLAN ID... sa /piso/interfaces. Kasama ang lahat ng feature at ayos ng 1.5.15 (WAN private-subnet <router-ip>/admin access).",
   "arm": {
-   "url": "RapidFi-update-1.5.15-opi-isp-arm.rfu",
-   "size": 9455097,
-   "b2": "0f904c4913f243dd774763f58a178e435cd75c2c79f8ffa724ba5a2dd607b6f6",
-   "sha256": "531d3bcc1f007c9d99619b297219b288df5e8371affa3deef1b3c168a6460b78",
+   "url": "RapidFi-update-1.5.16-opi-isp-arm.rfu",
+   "size": 9464246,
+   "b2": "ff579b06d10e76d971b43ea45702af95bcaf87cdc286f224f29ffa67c0a2794a",
+   "sha256": "981ae92c23788257a1ac6e2d282e1bb19d2457fbdf4c9492f3313dcea39d0fa2",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.15-opi-isp-x86_64.rfu",
-   "size": 9706114,
-   "b2": "854589a078c5d5dc2de8bc5d5921d996f328e091d4960e87c2dfa578b0a84d6b",
-   "sha256": "07754a2df8873bf6eb0f828f83a6c93197150f4cf843949638ef835e685acf5f",
+   "url": "RapidFi-update-1.5.16-opi-isp-x86_64.rfu",
+   "size": 9717601,
+   "b2": "363c087b4a4c94e235f9f5e1f97cd88ab83aec898a3ac7b8a594408e2bc49276",
+   "sha256": "e6332a44efac5da9f4dd3200554a418d2a87793ba6af0408d02f81e8ac34d7ce",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
