@@ -1,26 +1,26 @@
 {
  "product": "rapidfi",
  "channel": "stable",
- "generated": 1798269129,
+ "generated": 1798532066,
  "min_supported": "1.4.1-opi-isp",
  "revoked_versions": [],
  "latest": {
-  "version": "1.5.16-opi-isp",
-  "changelog_en": "RapidFi 1.5.16: Fixed VLAN DHCP and captive portal on /piso/interfaces for tagged APs/ONUs (HG8145V5, Comfast, TP-Link, etc.). All portal VLANs (portal_vlans and network.piso_dev.ports, including custom-named 802.1Q VLANs) are now automatically restored UP and re-attached to br-piso across reboots, netifd reloads, and link bounces. Enabled Linux bridge port isolation (isolated on) and instant forwarding (stp_state 0, forward_delay 0) on br-piso so multi-VLAN and untagged+tagged AP trunks never echo DHCP/ARP across VLANs or flap MAC tables. Also ensures br-piso DHCP/DNS/:80/:2080 fw4 input rules are always present, avoids duplicate UCI 802.1Q device sections, and adds a physical adapter dropdown for New VLAN ID... in /piso/interfaces. Includes all features and fixes of 1.5.15 (WAN private-subnet <router-ip>/admin access).",
-  "changelog_tl": "RapidFi 1.5.16: Inayos ang VLAN DHCP at captive portal sa /piso/interfaces para sa mga naka-VLAN na AP/ONU (HG8145V5, Comfast, TP-Link, atbp.). Awtomatiko nang ibinabalik na UP at naka-attach sa br-piso ang lahat ng portal VLANs (portal_vlans at network.piso_dev.ports, pati custom-named 802.1Q VLANs) kahit pagkatapos mag-reboot, mag-netifd reload, o mag-link bounce. Naka-ON na ang Linux bridge port isolation (isolated on) at instant forwarding (stp_state 0, forward_delay 0) sa br-piso para hindi mag-echo ang DHCP/ARP sa ibang VLAN at hindi mag-MAC flap ang mga multi-VLAN/trunked APs. Sinisiguro ring laging nandoon ang br-piso DHCP/DNS/:80/:2080 rules sa fw4, iniiwasan ang duplicate UCI 802.1Q device sections, at ginawang dropdown ng physical adapters ang Parent sa New VLAN ID... sa /piso/interfaces. Kasama ang lahat ng feature at ayos ng 1.5.15 (WAN private-subnet <router-ip>/admin access).",
+  "version": "1.5.17-opi-isp",
+  "changelog_en": "RapidFi 1.5.17: Fixed Multi-WAN failover (/network/multi-wan) so internet stays continuous for the router, PPPoE subscribers, and PisoWiFi clients whenever the first WAN or any WAN goes down (link down or upstream blackhole with link up) while other WANs remain up, and automatically rejoins when restored. Added dedicated per-WAN probe routing tables (211..218) so health checks always exit each WAN's own interface (DHCP, static, PPPoE, with/without VLAN) at boot and while down for reliable recovery. Added NAT reply-IP conntrack eviction and healthy-only natpin rules so stale flows on a dead WAN recover immediately across failover, balance, and balance_failover policies. Added automatic DNS failover (updating resolv.conf.auto with healthy WANs' DNS plus 1.1.1.1/8.8.8.8/9.9.9.9 without restarting dnsmasq), fixed PPPoE/multi-route gateway parsing, unlocked Load Balance & Failover mode by default, and enabled immediate link-down and fast boot failover.",
+  "changelog_tl": "RapidFi 1.5.17: Inayos ang Multi-WAN failover (/network/multi-wan) para tuloy-tuloy pa rin ang internet ng router, mga PPPoE subscriber, at mga PisoWiFi client kapag nag-down ang unang WAN o kahit aling WAN (link down man o buhay ang link pero walang internet sa upstream) basta may natitirang buhay na WAN, at awtomatikong babalik kapag gumana ulit. Nagdagdag ng sariling per-WAN probe routing tables (211..218) para laging dumaan sa tamang WAN ang health check (DHCP, static, PPPoE, may VLAN o wala) kahit sa boot o habang down. Nagdagdag ng NAT reply-IP conntrack eviction at healthy-only natpin para agad makabalik ang mga lumang koneksyon sa failover, balance, at balance_failover. Nagdagdag ng awtomatikong DNS failover (ina-update ang resolv.conf.auto gamit ang DNS ng buhay na WAN at 1.1.1.1/8.8.8.8/9.9.9.9 nang hindi nire-restart ang dnsmasq), inayos ang PPPoE/multi-route gateway parsing, binuksan by default ang Load Balance & Failover, at pinabilis ang link-down at boot failover.",
   "arm": {
-   "url": "RapidFi-update-1.5.16-opi-isp-arm.rfu",
-   "size": 9464246,
-   "b2": "ff579b06d10e76d971b43ea45702af95bcaf87cdc286f224f29ffa67c0a2794a",
-   "sha256": "981ae92c23788257a1ac6e2d282e1bb19d2457fbdf4c9492f3313dcea39d0fa2",
+   "url": "RapidFi-update-1.5.17-opi-isp-arm.rfu",
+   "size": 9469896,
+   "b2": "690276f50a611b96d794360ef3af318adb503900393fda657b94c14c0d8b2fbd",
+   "sha256": "7538aebd723cdad09bf97844d23959f92baa3ee1c8d42235fa81fbd53fa99d64",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   },
   "x86_64": {
-   "url": "RapidFi-update-1.5.16-opi-isp-x86_64.rfu",
-   "size": 9717601,
-   "b2": "363c087b4a4c94e235f9f5e1f97cd88ab83aec898a3ac7b8a594408e2bc49276",
-   "sha256": "e6332a44efac5da9f4dd3200554a418d2a87793ba6af0408d02f81e8ac34d7ce",
+   "url": "RapidFi-update-1.5.17-opi-isp-x86_64.rfu",
+   "size": 9725684,
+   "b2": "afaf15b75cea84ebf59d3ad364706ad6a52b5c295a484124e99ee2247d00c5e2",
+   "sha256": "e123bec6dad31371f273c9e3a0dabbe3115ae40719910ca3b511c5f9b8102b6c",
    "min_from": "1.4.1-opi-isp",
    "restart": "manager+pisowifi"
   }
