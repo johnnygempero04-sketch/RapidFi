@@ -1,28 +1,26 @@
 {
- "product": "rapidfi",
- "channel": "stable",
- "generated": 1798532066,
- "min_supported": "1.4.1-opi-isp",
- "revoked_versions": [],
- "latest": {
-  "version": "1.5.17-opi-isp",
-  "changelog_en": "RapidFi 1.5.17: Fixed Multi-WAN failover (/network/multi-wan) so internet stays continuous for the router, PPPoE subscribers, and PisoWiFi clients whenever the first WAN or any WAN goes down (link down or upstream blackhole with link up) while other WANs remain up, and automatically rejoins when restored. Added dedicated per-WAN probe routing tables (211..218) so health checks always exit each WAN's own interface (DHCP, static, PPPoE, with/without VLAN) at boot and while down for reliable recovery. Added NAT reply-IP conntrack eviction and healthy-only natpin rules so stale flows on a dead WAN recover immediately across failover, balance, and balance_failover policies. Added automatic DNS failover (updating resolv.conf.auto with healthy WANs' DNS plus 1.1.1.1/8.8.8.8/9.9.9.9 without restarting dnsmasq), fixed PPPoE/multi-route gateway parsing, unlocked Load Balance & Failover mode by default, and enabled immediate link-down and fast boot failover.",
-  "changelog_tl": "RapidFi 1.5.17: Inayos ang Multi-WAN failover (/network/multi-wan) para tuloy-tuloy pa rin ang internet ng router, mga PPPoE subscriber, at mga PisoWiFi client kapag nag-down ang unang WAN o kahit aling WAN (link down man o buhay ang link pero walang internet sa upstream) basta may natitirang buhay na WAN, at awtomatikong babalik kapag gumana ulit. Nagdagdag ng sariling per-WAN probe routing tables (211..218) para laging dumaan sa tamang WAN ang health check (DHCP, static, PPPoE, may VLAN o wala) kahit sa boot o habang down. Nagdagdag ng NAT reply-IP conntrack eviction at healthy-only natpin para agad makabalik ang mga lumang koneksyon sa failover, balance, at balance_failover. Nagdagdag ng awtomatikong DNS failover (ina-update ang resolv.conf.auto gamit ang DNS ng buhay na WAN at 1.1.1.1/8.8.8.8/9.9.9.9 nang hindi nire-restart ang dnsmasq), inayos ang PPPoE/multi-route gateway parsing, binuksan by default ang Load Balance & Failover, at pinabilis ang link-down at boot failover.",
-  "arm": {
-   "url": "RapidFi-update-1.5.17-opi-isp-arm.rfu",
-   "size": 9469896,
-   "b2": "690276f50a611b96d794360ef3af318adb503900393fda657b94c14c0d8b2fbd",
-   "sha256": "7538aebd723cdad09bf97844d23959f92baa3ee1c8d42235fa81fbd53fa99d64",
-   "min_from": "1.4.1-opi-isp",
-   "restart": "manager+pisowifi"
-  },
-  "x86_64": {
-   "url": "RapidFi-update-1.5.17-opi-isp-x86_64.rfu",
-   "size": 9725684,
-   "b2": "afaf15b75cea84ebf59d3ad364706ad6a52b5c295a484124e99ee2247d00c5e2",
-   "sha256": "e123bec6dad31371f273c9e3a0dabbe3115ae40719910ca3b511c5f9b8102b6c",
-   "min_from": "1.4.1-opi-isp",
-   "restart": "manager+pisowifi"
+  "product": "rapidfi",
+  "channel": "stable",
+  "generated": 1798612717,
+  "min_supported": "1.4.1-opi-isp",
+  "revoked_versions": [],
+  "latest": {
+    "version": "1.5.18-opi-isp",
+    "changelog_en": "RapidFi 1.5.18: Added /api/mac/roam on the PisoWiFi daemon for Cloud PisoWiFi-linked Orange Pi (ARM) and x86_64 routers. Shared and roaming sessions from other Cloud PisoWiFi devices now sync in exact seconds instead of rounded whole minutes, and remote pause/resume states propagate reliably across devices without reducing any active local session time or recording duplicate sales. Blocked clients are skipped, invalid inputs are rejected, and existing bridge payloads as well as explicit apply_pause flags are supported.",
+    "changelog_tl": "RapidFi 1.5.18: Nagdagdag ng /api/mac/roam sa PisoWiFi daemon para sa mga Orange Pi (ARM) at x86_64 router na naka-link sa Cloud PisoWiFi. Eksakto na sa segundo (hindi na buong minuto) ang pagtanggap ng shared at roaming time galing sa ibang Cloud PisoWiFi device, at umaabot na rin nang maayos ang remote pause at resume nang hindi nababawasan ang natitirang oras ng lokal na session at walang dobleng benta. Ligtas sa blocked clients at invalid input, at tugma sa parehong lumang bridge format at bagong apply_pause flag.",
+    "arm": {
+      "url": "RapidFi-update-1.5.18-opi-isp-arm.rfu",
+      "size": 9470805,
+      "b2": "43a86f33815067b1b68ba2cf76b13a210d7a213776d117dedcce5c360717fef1",
+      "sha256": "9ac97a3583e1ba5423ba55d4f5ee7c62348ac443af53d67be66ba18d2a509371",
+      "min_from": "1.4.1-opi-isp"
+    },
+    "x86_64": {
+      "url": "RapidFi-update-1.5.18-opi-isp-x86_64.rfu",
+      "size": 9726872,
+      "b2": "e8ceb3ce089381d8e4e6038cdff7570c5cc9d360cbd50412b203878e796fc8e6",
+      "sha256": "cf0e2628142147ddf8bcb1bd7201bf9365a2b7169b95316c84d47fec29e443d7",
+      "min_from": "1.4.1-opi-isp"
+    }
   }
- }
 }

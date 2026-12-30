@@ -1,20 +1,19 @@
 {
- "product": "jktech-gb31",
- "channel": "gb31",
- "generated": 1798532066,
- "min_supported": "1.3.30-gb31",
- "revoked_versions": [],
- "latest": {
-  "version": "1.5.17-opi-isp",
-  "changelog_en": "RapidFi 1.5.17: Fixed Multi-WAN failover (/network/multi-wan) so internet stays continuous for the router, PPPoE subscribers, and PisoWiFi clients whenever the first WAN or any WAN goes down (link down or upstream blackhole with link up) while other WANs remain up, and automatically rejoins when restored. Added dedicated per-WAN probe routing tables (211..218) so health checks always exit each WAN's own interface (DHCP, static, PPPoE, with/without VLAN) at boot and while down for reliable recovery. Added NAT reply-IP conntrack eviction and healthy-only natpin rules so stale flows on a dead WAN recover immediately across failover, balance, and balance_failover policies. Added automatic DNS failover (updating resolv.conf.auto with healthy WANs' DNS plus 1.1.1.1/8.8.8.8/9.9.9.9 without restarting dnsmasq), fixed PPPoE/multi-route gateway parsing, unlocked Load Balance & Failover mode by default, and enabled immediate link-down and fast boot failover.",
-  "changelog_tl": "RapidFi 1.5.17: Inayos ang Multi-WAN failover (/network/multi-wan) para tuloy-tuloy pa rin ang internet ng router, mga PPPoE subscriber, at mga PisoWiFi client kapag nag-down ang unang WAN o kahit aling WAN (link down man o buhay ang link pero walang internet sa upstream) basta may natitirang buhay na WAN, at awtomatikong babalik kapag gumana ulit. Nagdagdag ng sariling per-WAN probe routing tables (211..218) para laging dumaan sa tamang WAN ang health check (DHCP, static, PPPoE, may VLAN o wala) kahit sa boot o habang down. Nagdagdag ng NAT reply-IP conntrack eviction at healthy-only natpin para agad makabalik ang mga lumang koneksyon sa failover, balance, at balance_failover. Nagdagdag ng awtomatikong DNS failover (ina-update ang resolv.conf.auto gamit ang DNS ng buhay na WAN at 1.1.1.1/8.8.8.8/9.9.9.9 nang hindi nire-restart ang dnsmasq), inayos ang PPPoE/multi-route gateway parsing, binuksan by default ang Load Balance & Failover, at pinabilis ang link-down at boot failover.",
-  "x86_64": {
-   "url": "RapidFi-update-1.5.17-opi-isp-gb31-x86_64.rfu",
-   "size": 9730805,
-   "b2": "dfe5d97b127fc72ebd6b783e70fab558c0bb31f465a004237be2dd84036f5fce",
-   "sha256": "99349db844f840417ae3a9f2ad47e310edbc7858f548bca23c487104ffdc6411",
-   "min_from": "1.3.30-gb31",
-   "restart": "manager+pisowifi"
+  "product": "rapidfi",
+  "channel": "gb31",
+  "generated": 1798612717,
+  "min_supported": "1.3.30-gb31",
+  "revoked_versions": [],
+  "latest": {
+    "version": "1.5.18-opi-isp",
+    "changelog_en": "RapidFi 1.5.18: Added /api/mac/roam on the PisoWiFi daemon for Cloud PisoWiFi-linked Orange Pi (ARM) and x86_64 routers. Shared and roaming sessions from other Cloud PisoWiFi devices now sync in exact seconds instead of rounded whole minutes, and remote pause/resume states propagate reliably across devices without reducing any active local session time or recording duplicate sales. Blocked clients are skipped, invalid inputs are rejected, and existing bridge payloads as well as explicit apply_pause flags are supported.",
+    "changelog_tl": "RapidFi 1.5.18: Nagdagdag ng /api/mac/roam sa PisoWiFi daemon para sa mga Orange Pi (ARM) at x86_64 router na naka-link sa Cloud PisoWiFi. Eksakto na sa segundo (hindi na buong minuto) ang pagtanggap ng shared at roaming time galing sa ibang Cloud PisoWiFi device, at umaabot na rin nang maayos ang remote pause at resume nang hindi nababawasan ang natitirang oras ng lokal na session at walang dobleng benta. Ligtas sa blocked clients at invalid input, at tugma sa parehong lumang bridge format at bagong apply_pause flag.",
+    "x86_64": {
+      "url": "RapidFi-update-1.5.18-opi-isp-gb31-x86_64.rfu",
+      "size": 9732138,
+      "b2": "3f9da469f986bc5c9f9aae80b4c08df1d2c969ca966b5e436a0d4775865a2b06",
+      "sha256": "1dedfd744a3b2d15260792e1892999afd373627d1d43cb25fccd49d36c596189",
+      "min_from": "1.3.30-gb31"
+    }
   }
- }
 }
